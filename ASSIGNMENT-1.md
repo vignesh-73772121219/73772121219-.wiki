@@ -33,6 +33,8 @@
   e. Area of Interest:
 
 ![VirtualBox_ubuntu23 10 73772121219_07_12_2023_12_02_10](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/e8a7a933-d25c-4328-9708-d6b976559017)
+![VirtualBox_ubuntu23 10 73772121219_07_12_2023_12_37_24](https://github.com/vignesh-73772121219/73772121219-/assets/153163988/d0ad91dd-edae-4091-b55c-6d3b018dba13)
+
 ## 5)Add the file to the staging area.
 ![VirtualBox_ubuntu23 10 73772121219_07_12_2023_12_43_58](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/bb63f97d-b305-4988-bd6a-7ae6c5c9efc2)
 ## 6)Commit the file to the repo
