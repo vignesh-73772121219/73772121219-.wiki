@@ -39,11 +39,12 @@ c. Push the new image to the dockerhub
 
 # Q4: Grafana 
 ## 1. Download and install Grafana in the Ubuntu VM 
-![VirtualBox_ubuntu23 10 73772121219_09_12_2023_10_39_53](https://github.com/vignesh-73772121219/73772121219-/assets/153163988/4f9e495e-529d-41b2-add8-a76da2e6c00c)
+![VirtualBox_ubuntu23 10 73772121219_09_12_2023_11_42_13](https://github.com/vignesh-73772121219/73772121219-/assets/153163988/9dc3c4f4-febf-4ad5-8e45-6b434fdd5c56)
+
 ## 2. Configure Prometheus as a data source in Grafana.
 ![VirtualBox_ubuntu23 10 73772121219_22_12_2023_10_02_56](https://github.com/vignesh-73772121219/73772121219-/assets/153163988/2fe4391d-b755-495d-8b81-d08a3d14f9f5)
 ## 3. Create a simple Grafana dashboard that visualizes metrics collected by Prometheus 
 ![VirtualBox_ubuntu23 10 73772121219_09_12_2023_11_35_52](https://github.com/vignesh-73772121219/73772121219-/assets/153163988/95101c98-2710-426f-b3a6-10718383e5cd)
-# Q8:Git in post
+# Q8:Dev.to post
 https://dev.to/vignesh__udhayakumar/terratest-91p
 
