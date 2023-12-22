@@ -67,7 +67,7 @@ e. Area of Interest:
 ## 4)Deploy the same app in Github Pages
 ![VirtualBox_ubuntu23 10 73772121219_08_12_2023_00_50_07](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/efcea229-2ba7-4e3e-a0e1-d32d186e3242)
 # Q5: Deploy the app in Github Pages via Jenkins
- ##1.Create a new freestyle job in Jenkins with the name of REGISTER_NUMBER_REACT_JOB
+## 1.Create a new freestyle job in Jenkins with the name of REGISTER_NUMBER_REACT_JOB
 ![VirtualBox_ubuntu23 10 73772121219_22_12_2023_09_37_06](https://github.com/vignesh-73772121219/73772121219-/assets/153163988/59cf1551-cd1c-4b3e-890e-8b131b05ce71)
 ## 2.Automate the deployment of above created code in this job. The job should be successfully executed
 ![VirtualBox_ubuntu23 10 73772121219_22_12_2023_09_42_11](https://github.com/vignesh-73772121219/73772121219-/assets/153163988/7566a027-9a3c-4802-aff3-ca447dfe43a1)
