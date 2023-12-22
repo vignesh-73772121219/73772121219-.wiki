@@ -44,6 +44,8 @@
 ![VirtualBox_ubuntu23 10 73772121219_07_12_2023_12_44_57](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/5b453809-03db-40ae-a1bf-cf46e2d774a4)
 # Q3 Jenkins
 ## 1)Download and install Jenkins in the Ubuntu VM
+![VirtualBox_ubuntu23 10 73772121219_22_12_2023_09_46_56](https://github.com/vignesh-73772121219/73772121219-/assets/153163988/62354260-f989-4745-811a-053dc62d1a55)
+
 ## 2)Configure Jenkins with the user name of your register number 
 ## 3)Create a freestyle project with the name of REGISTER_NUMBER_CI_JOB to display your register number using echo command
 ![VirtualBox_ubuntu23 10 73772121219_07_12_2023_15_27_28](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/d1443647-edd5-4abe-9b42-51c30f1e5c4b)
@@ -65,7 +67,11 @@ e. Area of Interest:
 ## 4)Deploy the same app in Github Pages
 ![VirtualBox_ubuntu23 10 73772121219_08_12_2023_00_50_07](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/efcea229-2ba7-4e3e-a0e1-d32d186e3242)
 # Q5: Deploy the app in Github Pages via Jenkins
-
+ ##1.Create a new freestyle job in Jenkins with the name of REGISTER_NUMBER_REACT_JOB
+![VirtualBox_ubuntu23 10 73772121219_22_12_2023_09_37_06](https://github.com/vignesh-73772121219/73772121219-/assets/153163988/59cf1551-cd1c-4b3e-890e-8b131b05ce71)
+## 2.Automate the deployment of above created code in this job. The job should be successfully executed
+![VirtualBox_ubuntu23 10 73772121219_22_12_2023_09_42_11](https://github.com/vignesh-73772121219/73772121219-/assets/153163988/7566a027-9a3c-4802-aff3-ca447dfe43a1)
+![VirtualBox_ubuntu23 10 73772121219_22_12_2023_09_43_05](https://github.com/vignesh-73772121219/73772121219-/assets/153163988/87afecd1-c3ac-4044-98ae-e953fe3d8838)
 
 
 
