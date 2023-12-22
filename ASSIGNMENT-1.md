@@ -20,6 +20,8 @@
 ![VirtualBox_ubuntu23 10 73772121219_07_12_2023_11_46_31](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/5f65038f-af15-4c38-9936-afa4984aeecf)
 
 ## 2)Create GitHub account with personal mail ID
+![Screenshot (5)](https://github.com/vignesh-73772121219/73772121219-/assets/153163988/0a442e48-da59-4bfb-ac1d-493c87928b9e)
+
 ![VirtualBox_ubuntu23 10 73772121219_07_12_2023_12_44_10](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/556fe63e-5a44-4417-9013-094b51fab0a9)
 
 ## 3)Create a remote repo in Github account with the name as register_number
