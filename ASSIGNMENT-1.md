@@ -51,7 +51,8 @@
 ![Visual Studio 95](https://github.com/vignesh-73772121219/73772121219-/assets/153163988/b33578c1-0bf0-4322-bb95-c81a47352199)
 
 ## 3)Create a freestyle project with the name of REGISTER_NUMBER_CI_JOB to display your register number using echo command
-![VirtualBox_ubuntu23 10 73772121219_07_12_2023_15_27_28](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/d1443647-edd5-4abe-9b42-51c30f1e5c4b)
+![Visual Studio 95](https://github.com/vignesh-73772121219/73772121219-/assets/153163988/d4ea38ff-59e1-43b3-8fda-a70649774eea)
+
 # Q4:Create react app
 ## 1)Create a basic react app
 ![screen shot( 5627910)](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/c9f73d14-1960-4821-904f-3bc613989dab)
