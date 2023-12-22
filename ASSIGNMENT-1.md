@@ -51,13 +51,12 @@
 ![Visual Studio 95](https://github.com/vignesh-73772121219/73772121219-/assets/153163988/b33578c1-0bf0-4322-bb95-c81a47352199)
 
 ## 3)Create a freestyle project with the name of REGISTER_NUMBER_CI_JOB to display your register number using echo command
-![Visual Studio 95](https://github.com/vignesh-73772121219/73772121219-/assets/153163988/d4ea38ff-59e1-43b3-8fda-a70649774eea)
+![Visual Studio 44764595](https://github.com/vignesh-73772121219/73772121219-/assets/153163988/25c5dc87-f24b-4bf7-a3e4-8054b7e3ed93)
+
 
 # Q4:Create react app
 ## 1)Create a basic react app
-![screen shot( 5627910)](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/c9f73d14-1960-4821-904f-3bc613989dab)
-
-
+![Visual Studio 447654695](https://github.com/vignesh-73772121219/73772121219-/assets/153163988/dcf01f56-a1e5-4ed0-8a8f-2cf96f018b03)
 ## 2)Edit the app to display the below mentioned details: 
 a. Name:
 b. Department:
@@ -66,7 +65,7 @@ d. Register Number:
 e. Area of Interest:
 ![VirtualBox_ubuntu23 10 73772121219_07_12_2023_12_02_10](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/8b94d804-36fd-4e95-b381-d2f3eeda7008)
 ## 3)Test the app locally 
-![VirtualBox_ubuntu23 10 73772121219_07_12_2023_23_38_16](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/5e5d3e7b-c50d-43a8-9cb3-47fa89ce0aa7)
+![VirtualBox_ubuntu23 10 73772121219_07_12_2023_23_23_57](https://github.com/vignesh-73772121219/73772121219-/assets/153163988/72d8e805-cb75-4f00-8459-7405fda80e43)
 
 ## 4)Deploy the same app in Github Pages
 ![VirtualBox_ubuntu23 10 73772121219_08_12_2023_00_50_07](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/efcea229-2ba7-4e3e-a0e1-d32d186e3242)
